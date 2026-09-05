@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The House of Wisdom & Power - Pastor Victor Apalowo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', 'Georgia', serif; color: white; text-align: center; background: linear-gradient(rgba(10, 15, 30, 0.82), rgba(45, 27, 105, 0.85)), url('https://picsum.photos/1200/800') no-repeat center fixed; background-size: cover; background-attachment: fixed; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  .header { padding: 60px 20px 40px; }
+    h1 { color: #FFD700; font-size: 2.2em; margin-bottom: 8px; text-shadow: 0 0 20px rgba(255,215,0,0.9); letter-spacing: 2px; }
+  .led-by { color: #FFD700; font-size: 1.2em; margin-bottom: 12px; }
+  .tagline { color: #FFFFFF; font-size: 1.1em; font-style: italic; max-width: 600px; margin: 0 auto 20px; }
+  .pastor-img { width: 190px; height: 190px; border-radius: 50%; border: 5px solid #FFD700; object-fit: contain; background: #0a0f1e; padding: 6px; margin: 0 auto 25px; box-shadow: 0 0 50px rgba(255,215,0,0.9); }
+  .section { padding: 40px 0; }
+  .glass-card { background: rgba(255, 255, 255, 0.10); backdrop-filter: blur(15px); border-radius: 20px; padding: 30px 25px; margin: 25px auto; max-width: 800px; border: 1px solid rgba(255,215,0,0.3); text-align: left; }
+  .center-verse { text-align: center; background: rgba(255,215,0,0.12); }
+    h3 { color: #FFD700; font-size: 1.8em; margin-bottom: 15px; font-weight: 600; text-align: center; }
+    p { line-height: 1.8; font-size: 1em; margin-bottom: 15px; color: #F8F8F8; }
+  .bible-ref { color: #FFD700; font-weight: bold; font-style: italic; display: block; margin: 12px 0; text-align: center; }
+  .btn { display: block; padding: 16px; background: linear-gradient(135deg, #FFD700, #D4A017); color: #1a1a1a; text-decoration: none; font-weight: bold; border-radius: 12px; font-size: 1em; text-align: center; margin: 8px auto; max-width: 400px; cursor: pointer; border: none; }
+  .btn-whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); color: white; }
+  .btn-outline { background: rgba(255,215,0,0.15); border: 2px solid #FFD700; color: #FFD700; }
+  .btn-donate { background: linear-gradient(135deg, #FF6B6B, #C92A2A); color: white; }
+  .verse-day { font-size: 1.3em; color: #FFD700; font-weight: 600; line-height: 1.5; margin: 15px 0; }
+  .verse-ref { font-size: 1.1em; color: #D4A017; }
+  .contact-grid { display: grid; grid-template-columns: 1fr; gap: 15px; text-align: center; max-width: 600px; margin: 20px auto; }
+  .contact-grid b { color: #FFD700; }
+  .testimony-card { background: rgba(0,0,0,0.40); border: 1px solid rgba(255,215,0,0.3); border-radius: 15px; padding: 15px; text-align: left; margin: 10px 0; }
+  .testimony-name { color: #FFD700; font-weight: bold; }
+  .testimony-date { color: #D4A017; font-size: 0.8em; }
+  .footer { padding: 30px 20px; margin-top: 30px; border-top: 2px solid rgba(255,215,0,0.4); background: rgba(0,0,0,0.3); }
+  .footer h2 { color: #FFD700; font-size: 2em; text-shadow: 0 0 15px rgba(255,215,0,0.8); }
+  .popup { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); justify-content: center; align-items: center; z-index: 999; }
+  .popup-content { background: #1a1a1a; padding: 30px; border-radius: 15px; border: 2px solid #FFD700; width: 90%; max-width: 450px; text-align: left; }
+  .popup-content input,.popup-content textarea { width: 100%; padding: 12px; margin: 8px 0; border-radius: 8px; border: 1px solid #FFD700; background: #0a0a0a; color: white; }
+  .close-btn { background: #c62828; color: white; padding: 8px 15px; border: none; border-radius: 8px; float: right; cursor: pointer; }
+  .teaching-card { background: rgba(0,0,0,0.50); border-left: 4px solid #FFD700; padding: 20px; margin: 15px auto; max-width: 700px; border-radius: 10px; text-align: left; }
+  .teaching-date { color: #D4A017; font-size: 0.9em; }
+  .comment-box { margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(255,215,0,0.3); }
+  .comment-input { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #FFD700; background: #0a0a0a; color: white; margin: 8px 0; }
+  .single-comment { background:rgba(255,215,0,0.1); padding:10px; border-radius:8px; margin:8px 0; text-align:left; }
+  .error-text { color: #FF6B6B; font-size: 0.9em; }
+  .chapter-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; max-width: 600px; margin: 20px auto; }
+  .chapter-btn { padding: 15px; background: rgba(255,215,0,0.1); border: 1px solid #FFD700; color: #FFD700; border-radius: 10px; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="https://i.postimg.cc/VkcjFTHZ/Screenshot-20260729-092704.png" alt="Pastor Victor Apalowo" class="pastor-img">
+      <h1>THE HOUSE OF WISDOM & POWER MINISTRY</h1>
+      <p class="led-by">Led by Pastor Victor Apalowo</p>
+      <p class="tagline">Where the Word Illuminates and the Spirit Transforms</p>
+    </div>
+
+    <div class="section"><div class="glass-card"><h3>About Us</h3><span class="bible-ref">"Sanctify them by the truth; your word is truth." - John 17:17</span><p>We are a Sabbath-keeping assembly dedicated to teaching the Torah, keeping the Feasts of TMH [The Most High], and walking in the Commandments.</p></div></div>
+
+    <!-- NEW: LET THE WORD ILLUMINATE YOU -->
+    <div class="section"><div class="glass-card"><h3>✨ Let The Word Illuminate You</h3><span class="bible-ref">"Thy word is a lamp unto my feet, and a light unto my path." - Psalm 119:105</span><p>Daily meditation to guide your walk. The Word of TMH is alive and powerful. Come, let us feast on it together and let it transform our hearts and homes.</p></div></div>
+
+    <div class="section"><h3>📅 Upcoming Events</h3><span class="bible-ref">"There is a time for everything..." - Ecclesiastes 3:1</span><div id="eventsList">Loading events...</div></div>
+
+    <div class="section"><div class="glass-card"><h3>Need Spiritual Guidance?</h3><span class="bible-ref">"Call to me and I will answer you..." - Jeremiah 33:3</span><button onclick="openPopup()" class="btn btn-outline">Submit Prayer Request</button></div></div>
+
+    <div class="section"><h3>📢 Teachings</h3><div id="latestTeaching">Loading teaching...</div><div id="allTeachings" style="display:none;"></div><button onclick="toggleAllTeachings()" class="btn">View All Teachings</button></div>
+
+    <div class="section"><div class="glass-card center-verse"><h3>📖 Verse For Today</h3><p class="verse-day" id="verse">Loading today's word...</p><p class="verse-ref" id="ref"></p></div></div>
+
+    <!-- NEW: DREAM SECTION -->
+    <div class="section"><div class="glass-card"><h3>🌙 Dream & Vision Center</h3><span class="bible-ref">"And it shall come to pass in the last days... your young men shall see visions, and your old men shall dream dreams." - Acts 2:17</span><p>God still speaks through dreams and visions. Share your dream for interpretation and prayer. We believe in the prophetic.</p><button onclick="openPopup()" class="btn btn-outline">Submit Your Dream</button></div></div>
+
+    <!-- NEW: MANY CHAPTERS -->
+    <div class="section"><h3>📚 Many Chapters</h3><span class="bible-ref">"In my Father's house are many mansions" - John 14:2</span><div class="chapter-grid">
+      <a href="#teachings" class="chapter-btn">Teachings</a>
+      <a href="#events" class="chapter-btn">Events</a>
+      <a href="#prayer" class="chapter-btn">Prayer</a>
+      <a href="#testimonies" class="chapter-btn">Testimonies</a>
+    </div></div>
+
+    <div class="section"><div class="glass-card" style="text-align:center;"><h3>❤️ Support The Work</h3><span class="bible-ref">"Honor the Lord with your substance..." - Proverbs 3:9</span><a href="https://paystack.com/pay/yourlink" target="_blank" class="btn btn-donate">GIVE TITHE & OFFERING</a></div></div>
+
+    <div class="section"><h3>How Can We Serve You?</h3><div style="max-width:500px; margin:0 auto;"><a href="https://wa.me/2347066548425" class="btn">💛 Book Counseling</a><a href="https://wa.me/2347066548425" class="btn">🔥 Prayer & Deliverance</a></div></div>
+
+    <div class="section"><div class="glass-card"><h3>🔥 Testimonies Room</h3><span class="bible-ref">"They overcame by the word of their testimony." - Revelation 12:11</span><div id="testimonyWall">Loading testimonies...</div><a href="https://docs.google.com/forms/d/e/1FAIpQLSfCYl3xlM_iftnELok2LQPiBJudXJ_qLyHYqUl_E8Ym8riDkw/viewform" target="_blank" class="btn">Share Your Testimony</a></div></div>
+
+    <div class="section"><h3>📞 Join Us This Sabbath</h3><span class="bible-ref">"Remember the Sabbath day, to keep it holy." - Exodus 20:8</span><div class="contact-grid"><div><b>Church Address:</b><br>Omisanjana, Ado Ekiti, Nigeria</div><div><b>Service Times:</b><br>Sabbath: 8:00AM</div><div><b>WhatsApp:</b><br>+234 7066548425</div></div><a href="https://wa.me/2347066548425" class="btn btn-whatsapp">CHAT WITH US ON WHATSAPP</a></div>
+
+    <div class="footer"><h2>JESUS IS LORD</h2><p>The House of Wisdom & Power Ministry</p><p>© 2026 All Rights Reserved</p></div>
+  </div>
+
+  <div id="prayerPopup" class="popup"><div class="popup-content"><button class="close-btn" onclick="closePopup()">X</button><h3 style="color:#FFD700; text-align:center;">Submit Request</h3><form onsubmit="sendPrayer(event)"><input type="text" id="name" placeholder="Your Full Name" required><input type="tel" id="phone" placeholder="Your WhatsApp Number"><textarea id="prayer" placeholder="Share your prayer request or dream..." rows="4" required></textarea><button type="submit" class="btn btn-whatsapp">Send to Pastor</button></form></div></div>
+
+<script>
+  const devotionals = [
+    {text: "The Lord is my shepherd; I shall not want.", ref: "Psalm 23:1"},
+    {text: "I can do all things through Christ who strengthens me.", ref: "Philippians 4:13"},
+    {text: "For I know the plans I have for you, declares the Lord.", ref: "Jeremiah 29:11"},
+    {text: "Trust in the Lord with all your heart.", ref: "Proverbs 3:5"},
+    {text: "Be strong and courageous. Do not be afraid.", ref: "Joshua 1:9"}
+  ];
+  function showDevotional() { 
+    try {
+      const today = new Date().getDate(); 
+      const index = (today - 1) % devotionals.length; 
+      const d = devotionals[index]; 
+      document.getElementById("verse").innerText = `"${d.text}"`; 
+      document.getElementById("ref").innerText = `- ${d.ref}`;
+    } catch(e) {
+      document.getElementById("verse").innerText = "Error loading verse";
+    }
+  }
+  showDevotional();
+
+  const EVENTS_SHEET_ID = "1o-j6APkXCovQv0PP9ahzaylbGVbIeNY6hCxbpsojFPU";
+  const TESTIMONY_SHEET_ID = "1l3AXInbRv4jt41coQHkQpe-_H_bORYjrapE9dH73zVg";
+  const TEACHING_SHEET_ID = "1bzp9Y6lwjvwpy0AtNODCVUfNzRRJxyJ-KkRsYESGd4E";
+  const COMMENT_API_URL = "PASTE_YOUR_APPS_SCRIPT_URL_HERE";
+
+  async function fetchSheet(sheetId, sheetName) {
+    const url = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:json&sheet=${sheetName}`;
+    try {
+      const res = await fetch(url);
+      if(!res.ok) throw new Error("Network error");
+      const text = await res.text();
+      const json = JSON.parse(text.substring(47).slice(0, -2));
+      return json.table.rows;
+    } catch(e) {
+      console.log("Error loading", sheetName, e);
+      return null;
+    }
+  }
+
+  let allEvents = [];
+  async function loadEvents() {
+    allEvents = await fetchSheet(EVENTS_SHEET_ID, "Sheet1");
+    const div = document.getElementById("eventsList");
+    if(!allEvents || allEvents.length === 0) { div.innerHTML = "<p class='error-text'>No events found. Check Sheet is Published</p>"; return; }
+    
+    div.innerHTML = "";
+    allEvents.slice(0,3).forEach(row => { 
+      const date = row.c[0]?.f || row.c[0]?.v || "TBA"; 
+      const name = row.c[1]?.v || "TBA"; 
+      const time = row.c[2]?.v || "TBA"; 
+      const loc = row.c[3]?.v || "TBA";
+      
+      div.innerHTML += `
+        <div class="teaching-card">
+          <p style="margin: 6px 0; text-align: left;"><b style="color:#D4A017;">date</b> - ${date}</p>
+          <p style="margin: 6px 0; text-align: left;"><b style="color:#D4A017;">event</b> - <span style="color:#FFD700; font-weight:bold;">${name}</span></p>
+          <p style="margin: 6px 0; text-align: left;"><b style="color:#D4A017;">time</b> - ${time}</p>
+          <p style="margin: 6px 0; text-align: left;"><b style="color:#D4A017;">location</b> - ${loc}</p>
+        </div>`;
+    });
+  }
+
+  let allTeachings = []; let allComments = [];
+  async function loadTeachings() {
+    allTeachings = await fetchSheet(TEACHING_SHEET_ID, "Teachings");
+    allComments = await fetchSheet(TEACHING_SHEET_ID, "TeachingComments") || [];
+    
+    const div = document.getElementById("latestTeaching");
+    if(!allTeachings || allTeachings.length === 0) { div.innerHTML = "<p class='error-text'>No teachings found</p>"; return; }
+    
+    allTeachings = allTeachings.reverse();
+    displayLatestTeaching();
+  }
+  
+  function displayLatestTeaching() {
+    const t = allTeachings[0];
+    const id=t.c[0]?.v; const date=t.c[1]?.f||t.c[1]?.v; const title=t.c[2]?.v; const summary=t.c[3]?.v;
+    document.getElementById("latestTeaching").innerHTML = `
+      <div class="teaching-card">
+        <p class="teaching-date">${date}</p><h4 style="color:#FFD700;">${title}</h4><p>${summary}</p>
+        <div class="comment-box"><h4 style="color:#FFD700;">Comments</h4><div id="comments-${id}">${getComments(id)}</div>
+        <input id="name-${id}" class="comment-input" placeholder="Your Name">
+        <textarea id="comment-${id}" class="comment-input" placeholder="Leave a comment" rows="2"></textarea>
+        <button onclick="postComment('${id}')" class="btn-outline">Post Comment</button></div>
+      </div>`;
+  }
+  
+  function getComments(id){
+    let html=""; allComments.filter(r=>r.c[0]?.v==id).forEach(r=>{
+      html+=`<div class="single-comment"><b style="color:#FFD700;">${r.c[1]?.v}</b> <span style="font-size:0.8em; color:#D4A017;">${new Date(r.c[3]?.v).toLocaleDateString()}</span><p>${r.c[2]?.v}</p></div>`;
+    }); return html||"<p>No comments yet. Be the first.</p>";
+  }
+  
+  async function postComment(id){
+    const name=document.getElementById(`name-${id}`).value; const comment=document.getElementById(`comment-${id}`).value;
+    if(!name||!comment){alert("Please fill name and comment"); return;}
+    await fetch(COMMENT_API_URL, { method: "POST", body: JSON.stringify({teachingID: id, name: name, comment: comment}), headers: {"Content-Type": "application/json"} });
+    alert("Comment posted!"); document.getElementById(`comment-${id}`).value=""; setTimeout(loadTeachings, 1500);
+  }
+  
+  function toggleAllTeachings() {
+    const div=document.getElementById("allTeachings");
+    if(div.style.display==="none"){ div.style.display="block"; div.innerHTML="";
+      allTeachings.forEach(t=>{ const id=t.c[0]?.v; const date=t.c[1]?.f||t.c[1]?.v; const title=t.c[2]?.v; const summary=t.c[3]?.v;
+        div.innerHTML+=`<div class="teaching-card"><p class="teaching-date">${date}</p><h4 style="color:#FFD700;">${title}</h4><p>${summary}</p><div class="comment-box">${getComments(id)}</div></div>`;
+      });
+    }else{ div.style.display="none"; }
+  }
+
+  let allTestimonies=[];
+  async function loadTestimonies() {
+    allTestimonies = await fetchSheet(TESTIMONY_SHEET_ID, "Form Responses 2");
+    const wall=document.getElementById("testimonyWall");
+    if(!allTestimonies || allTestimonies.length === 0) { wall.innerHTML = "<p class='error-text'>No testimonies yet</p>"; return; }
+    
+    allTestimonies = allTestimonies.reverse();
+    wall.innerHTML="";
+    allTestimonies.slice(0,4).forEach(r=>{ const name=r.c[3]?.v; const date=r.c[1]?.f; const testimony=r.c[2]?.v;
+      wall.innerHTML+=`<div class="testimony-card"><b class="testimony-name">${name}</b> - <span class="testimony-date">${date}</span><p>${testimony}</p></div>`;
+    });
+  }
+
+  function openPopup() { document.getElementById("prayerPopup").style.display = "flex"; }
+  function closePopup() { document.getElementById("prayerPopup").style.display = "none"; }
+  function sendPrayer(e) { e.preventDefault(); const name = document.getElementById("name").value; const phone = document.getElementById("phone").value; const prayer = document.getElementById("prayer").value; const message = `Hello Pastor, My Name: ${name}%0APhone: ${phone}%0AMessage: ${prayer}`; window.open(`https://wa.me/2347066548425?text=${message}`, '_blank'); closePopup(); }
+
+  loadEvents(); loadTeachings(); loadTestimonies();
+</script>
+</body>
+</html>
